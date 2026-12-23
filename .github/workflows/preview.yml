@@ -1,0 +1,56 @@
+name: Preview
+
+on: pull_request
+
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  deployments: read
+  id-token: write # Vercel accepts this job's GitHub token as a login (Trusted Sources)
+
+jobs:
+  test:
+    name: Test Vercel preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.SHA }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+
+      - name: Wait for the preview of this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for _ in $(seq 60); do
+            id=$(gh api "repos/$GITHUB_REPOSITORY/deployments?sha=$SHA&environment=Preview" --jq '.[0].id // empty')
+            if [ -n "$id" ]; then
+              read -r state url < <(gh api "repos/$GITHUB_REPOSITORY/deployments/$id/statuses" --jq '.[0] | "\(.state) \(.environment_url)"')
+              case "$state" in
+                success) echo "Testing $url"; echo "BASE_URL=$url" >> "$GITHUB_ENV"; exit 0 ;;
+                failure | error) echo "::error::The Vercel deployment failed"; exit 1 ;;
+              esac
+            fi
+            sleep 10
+          done
+          echo "::error::No Vercel preview for $SHA after 10 minutes"
+          exit 1
+
+      - name: Test the preview
+        run: |
+          VERCEL_OIDC_TOKEN=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -r .value)
+          echo "::add-mask::$VERCEL_OIDC_TOKEN"
+          export VERCEL_OIDC_TOKEN
+          npm run test:e2e
