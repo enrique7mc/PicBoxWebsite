@@ -65,12 +65,12 @@ const faqData = {
     {
       question: "Which iPad models are supported?",
       answer:
-        "PicBox supports all iPads running iPadOS 17 or later. This includes iPad Pro, iPad Air, iPad mini, and standard iPad models from recent years.",
+        "PicBox works on every iPad that runs iPadOS 16 or later: iPad (5th generation and later), iPad mini (5th generation and later), iPad Air (3rd generation and later), and every iPad Pro.",
     },
     {
       question: "Does it work on older iPads?",
       answer:
-        "If your iPad runs iPadOS 17, PicBox will work. Older iPads that cannot update to iPadOS 17 are not supported due to required system features.",
+        "Yes, if your iPad runs iPadOS 16 or later. That includes iPads from 2017, such as the iPad (5th generation), and even the first iPad Pro from 2015. To check yours, open Settings > General > About. iPads that cannot update to iPadOS 16 are not supported.",
     },
   ],
   features: [
