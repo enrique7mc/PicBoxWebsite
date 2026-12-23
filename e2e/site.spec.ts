@@ -20,7 +20,8 @@ test.beforeEach(async ({ page, baseURL }) => {
 
 async function expectPage(page: Page, lang: 'en' | 'es', heading: string) {
   await expect(page.locator('h1')).toHaveText(heading);
-  await expect(page.locator('html')).toHaveAttribute('lang', lang);
+  // index.html starts with lang="en". data-rh shows that the app has set the real value.
+  await expect(page.locator('html[data-rh="lang"]')).toHaveAttribute('lang', lang);
 }
 
 for (const { path, en, es } of PAGES) {
