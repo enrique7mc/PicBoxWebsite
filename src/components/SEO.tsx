@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
-const SITE_URL = 'https://picbox.app';
+const SITE_URL = 'https://picbox.xemc.dev';
 const SITE_NAME = 'PicBox';
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 const TWITTER_HANDLE = '@picboxapp';
@@ -62,7 +62,7 @@ export function SEO({
     ],
     contactPoint: {
       '@type': 'ContactPoint',
-      email: 'support@picbox.app',
+      email: 'support@xemc.dev',
       contactType: 'customer support',
     },
   };

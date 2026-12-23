@@ -121,7 +121,7 @@ const faqData = {
     {
       question: "How do I get support?",
       answer:
-        "Email us at support@picbox.app. We're happy to help with setup, troubleshooting, or feature requests.",
+        "Email us at support@xemc.dev. We're happy to help with setup, troubleshooting, or feature requests.",
     },
   ],
   photos: [
@@ -366,7 +366,7 @@ export function FAQPage() {
           <h2 className={styles.categoryTitle}>{t('sections.stillQuestions')}</h2>
           <p>
             {t('contact.text')}{" "}
-            <a href="mailto:support@picbox.app" className={styles.link}>
+            <a href="mailto:support@xemc.dev" className={styles.link}>
               {t('contact.email')}
             </a>.
           </p>

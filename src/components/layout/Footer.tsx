@@ -62,7 +62,7 @@ export function Footer({ variant = 'minimal' }: FooterProps) {
             <h4 className={styles.columnTitle}>{t('footer.resources.title')}</h4>
             <nav className={styles.linksList}>
               <Link to="/faq" className={styles.link}>{t('footer.resources.faq')}</Link>
-              <a href="mailto:support@picbox.app" className={styles.link}>{t('footer.resources.support')}</a>
+              <a href="mailto:support@xemc.dev" className={styles.link}>{t('footer.resources.support')}</a>
               <Link to="/privacy" className={styles.link}>{t('footer.resources.privacy')}</Link>
             </nav>
           </div>

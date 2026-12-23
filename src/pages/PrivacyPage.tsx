@@ -10,7 +10,7 @@ export function PrivacyPage() {
     <PageWrapper footerVariant="minimal">
       <SEO
         title={t('seo.title', 'Privacy Policy')}
-        description={t('seo.description', 'PicBox Privacy Policy. Learn how we protect your data. Your photos never leave your device - all processing happens locally on your iPad.')}
+        description={t('seo.description', 'PicBox Privacy Policy. Your photos stay on your device. Learn what usage data PicBox collects and why.')}
       />
       <article className={styles.container}>
         <header className={styles.header}>
@@ -43,14 +43,33 @@ export function PrivacyPage() {
           <p>
             {t('sections.dataCollect.content')}
           </p>
+          <p>
+            {t('sections.dataCollect.events')}
+          </p>
+          <p>
+            {t('sections.dataCollect.technical')}
+          </p>
+          <p>
+            {t('sections.dataCollect.use')}
+          </p>
         </section>
 
         <section className={styles.section}>
           <h2 className={styles.heading}>{t('sections.thirdParty.title')}</h2>
 
+          <h3 className={styles.subheading}>{t('sections.thirdParty.telemetryDeck.title')}</h3>
+          <p>
+            {t('sections.thirdParty.telemetryDeck.content')}
+          </p>
+
           <h3 className={styles.subheading}>{t('sections.thirdParty.weatherKit.title')}</h3>
           <p>
             {t('sections.thirdParty.weatherKit.content')}
+          </p>
+
+          <h3 className={styles.subheading}>{t('sections.thirdParty.placeNames.title')}</h3>
+          <p>
+            {t('sections.thirdParty.placeNames.content')}
           </p>
 
           <h3 className={styles.subheading}>{t('sections.thirdParty.appStore.title')}</h3>
@@ -84,7 +103,7 @@ export function PrivacyPage() {
           <h2 className={styles.heading}>{t('sections.contact.title')}</h2>
           <p>
             {t('sections.contact.content')}{' '}
-            <a href="mailto:support@picbox.app" className={styles.link}>
+            <a href="mailto:support@xemc.dev" className={styles.link}>
               {t('sections.contact.email')}
             </a>.
           </p>

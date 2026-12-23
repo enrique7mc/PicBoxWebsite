@@ -1,47 +1,58 @@
 {
   "seo": {
     "title": "Privacy Policy",
-    "description": "PicBox Privacy Policy. Learn how we protect your data. Your photos never leave your device - all processing happens locally on your iPad."
+    "description": "PicBox Privacy Policy. Your photos stay on your device. Learn what usage data PicBox collects and why."
   },
   "page": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: January 21, 2025",
-    "intro": "PicBox is designed with your privacy as a core principle. We believe your photos and personal data should stay on your device, where they belong."
+    "lastUpdated": "Last updated: December 22, 2026",
+    "intro": "PicBox is designed with your privacy as a core principle. Your photos stay on your device, where they belong. This page explains what the app uses, what it sends, and to whom."
   },
   "sections": {
     "dataAccess": {
       "title": "Data We Access",
       "photoLibrary": {
         "title": "Photo Library",
-        "content": "PicBox requests access to your Photo Library to display your photos as a digital frame. This access is read-only—we never modify, copy, or upload your photos anywhere. All photo processing happens entirely on your device."
+        "content": "PicBox requests access to your Photo Library to display your photos as a digital frame. It never edits, deletes, or uploads your photos. All photo processing, including face detection, happens on your device. If you use iCloud Photos, Apple downloads your own photos to your device when PicBox shows them."
       },
       "location": {
         "title": "Location",
-        "content": "If you enable the weather overlay feature, PicBox requests your location to show local weather conditions. Your location data is sent only to Apple's WeatherKit service and is never stored or transmitted elsewhere."
+        "content": "If you turn on the weather overlay, PicBox requests your location to show local weather. When PicBox shows where a photo was taken, it uses the location saved in the photo to look up the place name. In both cases the location goes only to Apple. We never receive it."
       }
     },
     "dataCollect": {
       "title": "Data We Collect",
-      "content": "We do not collect any personal data. PicBox operates entirely offline with no user accounts, no analytics, and no tracking. Your usage patterns, photo metadata, and preferences stay on your device."
+      "content": "PicBox collects usage data so we can see which features people use and what needs fixing. This data is not linked to your identity. PicBox has no user accounts, and it never collects your photos, their names, or where they were taken.",
+      "events": "Usage data includes events such as starting a slideshow, how long it ran, how many photos it had, changing a setting, onboarding steps, your answer to a permission request, and opening the purchase screen and its result.",
+      "technical": "Each event also carries technical details, such as your device model, screen size, system and app version, language, region, time zone, and display and accessibility settings. It carries an identifier so we can count devices. PicBox turns that identifier into a code (a hash) before sending it. It does not contain your name, email address, or Apple Account.",
+      "use": "PicBox shows no ads. We do not use this data to track you across other apps or websites."
     },
     "thirdParty": {
       "title": "Third-Party Services",
+      "telemetryDeck": {
+        "title": "TelemetryDeck",
+        "content": "Usage data is sent to TelemetryDeck, an analytics service that processes it for us. TelemetryDeck states that it does not store IP addresses for app events. See TelemetryDeck's privacy policy for details."
+      },
       "weatherKit": {
         "title": "Apple WeatherKit",
-        "content": "When weather overlay is enabled, we use Apple's WeatherKit to fetch current conditions. This requires sending your approximate location to Apple. See Apple's privacy policy for details on how they handle this data."
+        "content": "When the weather overlay is on, we use Apple's WeatherKit to fetch current conditions. This requires sending your approximate location to Apple. See Apple's privacy policy for details on how they handle this data."
+      },
+      "placeNames": {
+        "title": "Photo Locations",
+        "content": "When PicBox shows where a photo was taken, we use Apple's geocoding service to turn the photo's saved location into a place name. This requires sending that location to Apple."
       },
       "appStore": {
         "title": "App Store",
-        "content": "PicBox is distributed through the Apple App Store. Apple may collect data related to your purchase and download. This is governed by Apple's privacy policy, not ours."
+        "content": "PicBox is distributed through the Apple App Store. Apple handles all payments, and we never see your payment details. Apple may collect data related to your purchase and download. This is governed by Apple's privacy policy, not ours."
       }
     },
     "dataStorage": {
       "title": "Data Storage",
-      "content": "All app settings and preferences are stored locally on your device using standard iOS storage mechanisms. Nothing is synced to the cloud or backed up to external servers."
+      "content": "Your photo selections, settings, and preferences are stored on your device. PicBox does not sync them to a server. If you back up your device, Apple may include them in that backup. Only the usage data described above leaves your device to reach our analytics service."
     },
     "children": {
       "title": "Children's Privacy",
-      "content": "PicBox does not knowingly collect any information from children. Since we don't collect any personal data from any users, this applies to users of all ages."
+      "content": "PicBox does not ask anyone for a name, email address, or age. The usage data described above is the same for every user, so we cannot tell whether a user is a child."
     },
     "changes": {
       "title": "Changes to This Policy",
@@ -50,7 +61,7 @@
     "contact": {
       "title": "Contact Us",
       "content": "Questions about privacy? Reach out at",
-      "email": "support@picbox.app"
+      "email": "support@xemc.dev"
     }
   }
 }

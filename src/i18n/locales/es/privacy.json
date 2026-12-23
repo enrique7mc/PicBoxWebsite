@@ -1,47 +1,58 @@
 {
   "seo": {
     "title": "Política de Privacidad",
-    "description": "Política de Privacidad de PicBox. Conoce cómo protegemos tus datos. Tus fotos nunca salen de tu dispositivo - todo el procesamiento ocurre localmente en tu iPad."
+    "description": "Política de Privacidad de PicBox. Tus fotos permanecen en tu dispositivo. Conoce qué datos de uso recopila PicBox y para qué."
   },
   "page": {
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: 21 de enero de 2025",
-    "intro": "PicBox está diseñado con tu privacidad como principio fundamental. Creemos que tus fotos y datos personales deben permanecer en tu dispositivo, donde pertenecen."
+    "lastUpdated": "Última actualización: 22 de diciembre de 2026",
+    "intro": "PicBox está diseñado con tu privacidad como principio fundamental. Tus fotos permanecen en tu dispositivo, donde pertenecen. Esta página explica qué usa la app, qué envía y a quién."
   },
   "sections": {
     "dataAccess": {
       "title": "Datos a los que Accedemos",
       "photoLibrary": {
         "title": "Biblioteca de Fotos",
-        "content": "PicBox solicita acceso a tu Biblioteca de Fotos para mostrar tus fotos como un marco digital. Este acceso es de solo lectura—nunca modificamos, copiamos ni subimos tus fotos a ningún lugar. Todo el procesamiento de fotos ocurre completamente en tu dispositivo."
+        "content": "PicBox solicita acceso a tu Biblioteca de Fotos para mostrar tus fotos como un marco digital. Nunca edita, elimina ni sube tus fotos. Todo el procesamiento de fotos, incluida la detección de rostros, ocurre en tu dispositivo. Si usas Fotos en iCloud, Apple descarga tus propias fotos a tu dispositivo cuando PicBox las muestra."
       },
       "location": {
         "title": "Ubicación",
-        "content": "Si habilitas la función de superposición del clima, PicBox solicita tu ubicación para mostrar las condiciones climáticas locales. Tus datos de ubicación solo se envían al servicio WeatherKit de Apple y nunca se almacenan ni transmiten a otro lugar."
+        "content": "Si activas la superposición del clima, PicBox solicita tu ubicación para mostrar el clima local. Cuando PicBox muestra dónde se tomó una foto, usa la ubicación guardada en la foto para buscar el nombre del lugar. En ambos casos, la ubicación se envía solo a Apple. Nosotros nunca la recibimos."
       }
     },
     "dataCollect": {
       "title": "Datos que Recopilamos",
-      "content": "No recopilamos ningún dato personal. PicBox opera completamente sin conexión, sin cuentas de usuario, sin analíticas y sin rastreo. Tus patrones de uso, metadatos de fotos y preferencias permanecen en tu dispositivo."
+      "content": "PicBox recopila datos de uso para saber qué funciones se utilizan y qué debemos corregir. Estos datos no están vinculados a tu identidad. PicBox no tiene cuentas de usuario y nunca recopila tus fotos, sus nombres ni el lugar donde se tomaron.",
+      "events": "Los datos de uso incluyen eventos como iniciar una presentación, cuánto duró, cuántas fotos tenía, cambiar un ajuste, los pasos de la introducción, tu respuesta a una solicitud de permiso, y abrir la pantalla de compra y su resultado.",
+      "technical": "Cada evento también incluye detalles técnicos, como el modelo de tu dispositivo, el tamaño de pantalla, la versión del sistema y de la app, el idioma, la región, la zona horaria y los ajustes de pantalla y accesibilidad. Incluye un identificador que nos permite contar dispositivos. PicBox convierte ese identificador en un código (un hash) antes de enviarlo. No contiene tu nombre, tu correo electrónico ni tu Cuenta de Apple.",
+      "use": "PicBox no muestra anuncios. No usamos estos datos para rastrearte en otras apps o sitios web."
     },
     "thirdParty": {
       "title": "Servicios de Terceros",
+      "telemetryDeck": {
+        "title": "TelemetryDeck",
+        "content": "Los datos de uso se envían a TelemetryDeck, un servicio de analíticas que los procesa para nosotros. TelemetryDeck indica que no almacena direcciones IP de los eventos de la app. Consulta la política de privacidad de TelemetryDeck para más detalles."
+      },
       "weatherKit": {
         "title": "Apple WeatherKit",
-        "content": "Cuando la superposición del clima está habilitada, usamos WeatherKit de Apple para obtener las condiciones actuales. Esto requiere enviar tu ubicación aproximada a Apple. Consulta la política de privacidad de Apple para conocer cómo manejan estos datos."
+        "content": "Cuando la superposición del clima está activada, usamos WeatherKit de Apple para obtener las condiciones actuales. Esto requiere enviar tu ubicación aproximada a Apple. Consulta la política de privacidad de Apple para conocer cómo manejan estos datos."
+      },
+      "placeNames": {
+        "title": "Ubicación de las Fotos",
+        "content": "Cuando PicBox muestra dónde se tomó una foto, usamos el servicio de geocodificación de Apple para convertir la ubicación guardada en la foto en el nombre de un lugar. Esto requiere enviar esa ubicación a Apple."
       },
       "appStore": {
         "title": "App Store",
-        "content": "PicBox se distribuye a través de la App Store de Apple. Apple puede recopilar datos relacionados con tu compra y descarga. Esto se rige por la política de privacidad de Apple, no la nuestra."
+        "content": "PicBox se distribuye a través de la App Store de Apple. Apple gestiona todos los pagos y nosotros nunca vemos tus datos de pago. Apple puede recopilar datos relacionados con tu compra y descarga. Esto se rige por la política de privacidad de Apple, no la nuestra."
       }
     },
     "dataStorage": {
       "title": "Almacenamiento de Datos",
-      "content": "Todas las configuraciones y preferencias de la app se almacenan localmente en tu dispositivo utilizando mecanismos de almacenamiento estándar de iOS. Nada se sincroniza con la nube ni se respalda en servidores externos."
+      "content": "Tus fotos seleccionadas, ajustes y preferencias se almacenan en tu dispositivo. PicBox no los sincroniza con ningún servidor. Si haces una copia de seguridad de tu dispositivo, Apple puede incluirlos en ella. Solo los datos de uso descritos arriba salen de tu dispositivo hacia nuestro servicio de analíticas."
     },
     "children": {
       "title": "Privacidad de Menores",
-      "content": "PicBox no recopila conscientemente información de menores. Dado que no recopilamos ningún dato personal de ningún usuario, esto aplica a usuarios de todas las edades."
+      "content": "PicBox no le pide a nadie su nombre, correo electrónico ni edad. Los datos de uso descritos arriba son los mismos para todos los usuarios, por lo que no podemos saber si un usuario es menor."
     },
     "changes": {
       "title": "Cambios a Esta Política",
@@ -50,7 +61,7 @@
     "contact": {
       "title": "Contáctanos",
       "content": "¿Preguntas sobre privacidad? Escríbenos a",
-      "email": "support@picbox.app"
+      "email": "support@xemc.dev"
     }
   }
 }
