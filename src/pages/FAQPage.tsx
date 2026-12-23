@@ -43,7 +43,7 @@ const faqData = {
     {
       question: "Do my photos leave my device?",
       answer:
-        "Never. Your photos stay entirely on your iPad. PicBox processes everything locally and never uploads, transmits, or stores your photos on any external servers.",
+        "No. PicBox processes your photos on your iPad and never uploads them. If you use iCloud Photos, Apple downloads your own photos to your iPad when needed. When PicBox shows where a photo was taken, it sends only that location to Apple to look up the place name.",
     },
     {
       question: "Is face detection done on-device?",
@@ -53,7 +53,7 @@ const faqData = {
     {
       question: "What data does the weather feature use?",
       answer:
-        "The weather overlay uses your device's location to fetch weather data from Apple's WeatherKit. Your location is sent only to Apple for this purpose and is not stored or shared.",
+        "The weather overlay sends your device's approximate location to Apple's WeatherKit to fetch local conditions. We never receive your location.",
     },
   ],
   compatibility: [
