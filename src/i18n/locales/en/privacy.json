@@ -35,7 +35,7 @@
       },
       "weatherKit": {
         "title": "Apple WeatherKit",
-        "content": "When the weather overlay is on, we use Apple's WeatherKit to fetch current conditions. This requires sending your approximate location to Apple. See Apple's privacy policy for details on how they handle this data."
+        "content": "When the weather overlay is on, we use Apple's WeatherKit to fetch current conditions. This requires sending your location to Apple. See Apple's privacy policy for details on how they handle this data."
       },
       "placeNames": {
         "title": "Photo Locations",

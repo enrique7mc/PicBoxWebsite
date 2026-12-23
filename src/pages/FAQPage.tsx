@@ -53,7 +53,7 @@ const faqData = {
     {
       question: "What data does the weather feature use?",
       answer:
-        "The weather overlay sends your device's approximate location to Apple's WeatherKit to fetch local conditions. We never receive your location.",
+        "The weather overlay sends your device's location to Apple's WeatherKit to fetch local conditions. We never receive your location.",
     },
   ],
   compatibility: [

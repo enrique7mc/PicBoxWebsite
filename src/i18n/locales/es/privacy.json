@@ -35,7 +35,7 @@
       },
       "weatherKit": {
         "title": "Apple WeatherKit",
-        "content": "Cuando la superposición del clima está activada, usamos WeatherKit de Apple para obtener las condiciones actuales. Esto requiere enviar tu ubicación aproximada a Apple. Consulta la política de privacidad de Apple para conocer cómo manejan estos datos."
+        "content": "Cuando la superposición del clima está activada, usamos WeatherKit de Apple para obtener las condiciones actuales. Esto requiere enviar tu ubicación a Apple. Consulta la política de privacidad de Apple para conocer cómo manejan estos datos."
       },
       "placeNames": {
         "title": "Ubicación de las Fotos",
