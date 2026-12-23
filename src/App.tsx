@@ -1,7 +1,7 @@
 import { Routes, Route, useLocation, useParams } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
-import { useTranslation } from 'react-i18next';
 import { useEffect } from 'react';
+import i18n from './i18n';
 import { ShowcasePage } from './pages/ShowcasePage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { FAQPage } from './pages/FAQPage';
@@ -9,14 +9,15 @@ import { FAQPage } from './pages/FAQPage';
 // Component wrapper to handle language from URL
 function LanguageWrapper({ children }: { children: React.ReactNode }) {
   const { lang } = useParams<{ lang: string }>();
-  const { i18n } = useTranslation();
 
+  // Use the shared i18n instance: the one from useTranslation() changes on every
+  // language change, so the outgoing /es page would switch back to Spanish.
   useEffect(() => {
     const urlLang = lang || 'en'; // Default to English if no language in URL
     if (i18n.language !== urlLang) {
       i18n.changeLanguage(urlLang);
     }
-  }, [lang, i18n]);
+  }, [lang]);
 
   return <>{children}</>;
 }
