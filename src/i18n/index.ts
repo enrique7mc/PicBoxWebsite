@@ -36,6 +36,8 @@ i18n
   .init({
     resources,
     fallbackLng: 'en',
+    // Without this list, the path detector accepts /faq and /privacy as languages
+    supportedLngs: ['en', 'es'],
     defaultNS,
     ns: ['common', 'home', 'faq', 'privacy'],
 
