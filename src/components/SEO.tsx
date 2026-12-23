@@ -79,11 +79,6 @@ export function SEO({
       price: '0',
       priceCurrency: 'USD',
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5',
-      ratingCount: '1',
-    },
     description: description || 'Transform your iPad into a stunning digital photo frame with cinematic Ken Burns effects and smart face detection.',
   };
 
