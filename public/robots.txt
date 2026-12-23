@@ -1,11 +1,11 @@
 # robots.txt for PicBox Website
-# https://picbox.app
+# https://picbox.xemc.dev
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://picbox.app/sitemap.xml
+Sitemap: https://picbox.xemc.dev/sitemap.xml
 
 # Crawl-delay (optional, for politeness)
 Crawl-delay: 1

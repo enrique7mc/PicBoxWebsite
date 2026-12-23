@@ -43,7 +43,7 @@ const faqData = {
     {
       question: "Do my photos leave my device?",
       answer:
-        "Never. Your photos stay entirely on your iPad. PicBox processes everything locally and never uploads, transmits, or stores your photos on any external servers.",
+        "No. PicBox processes your photos on your iPad and never uploads them. If you use iCloud Photos, Apple downloads your own photos to your iPad when needed. When PicBox shows where a photo was taken, it sends only that location to Apple to look up the place name.",
     },
     {
       question: "Is face detection done on-device?",
@@ -53,7 +53,7 @@ const faqData = {
     {
       question: "What data does the weather feature use?",
       answer:
-        "The weather overlay uses your device's location to fetch weather data from Apple's WeatherKit. Your location is sent only to Apple for this purpose and is not stored or shared.",
+        "The weather overlay sends your device's location to Apple's WeatherKit to fetch local conditions. We never receive your location.",
     },
   ],
   compatibility: [
@@ -65,12 +65,12 @@ const faqData = {
     {
       question: "Which iPad models are supported?",
       answer:
-        "PicBox supports all iPads running iPadOS 17 or later. This includes iPad Pro, iPad Air, iPad mini, and standard iPad models from recent years.",
+        "PicBox works on every iPad that runs iPadOS 16 or later: iPad (5th generation and later), iPad mini (5th generation and later), iPad Air (3rd generation and later), and every iPad Pro.",
     },
     {
       question: "Does it work on older iPads?",
       answer:
-        "If your iPad runs iPadOS 17, PicBox will work. Older iPads that cannot update to iPadOS 17 are not supported due to required system features.",
+        "Yes, if your iPad runs iPadOS 16 or later. That includes iPads from 2017, such as the iPad (5th generation), and even the first iPad Pro from 2015. To check yours, open Settings > General > About. iPads that cannot update to iPadOS 16 are not supported.",
     },
   ],
   features: [
@@ -121,7 +121,7 @@ const faqData = {
     {
       question: "How do I get support?",
       answer:
-        "Email us at support@picbox.app. We're happy to help with setup, troubleshooting, or feature requests.",
+        "Email us at support@xemc.dev. We're happy to help with setup, troubleshooting, or feature requests.",
     },
   ],
   photos: [
@@ -366,7 +366,7 @@ export function FAQPage() {
           <h2 className={styles.categoryTitle}>{t('sections.stillQuestions')}</h2>
           <p>
             {t('contact.text')}{" "}
-            <a href="mailto:support@picbox.app" className={styles.link}>
+            <a href="mailto:support@xemc.dev" className={styles.link}>
               {t('contact.email')}
             </a>.
           </p>

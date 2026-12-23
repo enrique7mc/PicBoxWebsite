@@ -4,74 +4,56 @@
 
   <!-- English Pages -->
   <url>
-    <loc>https://picbox.app/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/"/>
+    <loc>https://picbox.xemc.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://picbox.app/app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/app"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/app"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/app"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://picbox.app/faq</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/faq"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/faq"/>
+    <loc>https://picbox.xemc.dev/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/faq"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://picbox.app/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/privacy"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/privacy"/>
+    <loc>https://picbox.xemc.dev/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/privacy"/>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <!-- Spanish Pages -->
   <url>
-    <loc>https://picbox.app/es</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/"/>
+    <loc>https://picbox.xemc.dev/es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://picbox.app/es/app</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/app"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/app"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/app"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://picbox.app/es/faq</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/faq"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/faq"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/faq"/>
+    <loc>https://picbox.xemc.dev/es/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/faq"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://picbox.app/es/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.app/privacy"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.app/es/privacy"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.app/privacy"/>
+    <loc>https://picbox.xemc.dev/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://picbox.xemc.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://picbox.xemc.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://picbox.xemc.dev/privacy"/>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
