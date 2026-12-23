@@ -12,6 +12,7 @@ PicBox Website is a React 19 + TypeScript landing site for PicBox, a digital pho
 - `npm run build` - Production build (runs TypeScript check + Vite build)
 - `npm run lint` - Run ESLint
 - `npm run preview` - Preview production build locally
+- `npm run test:e2e` - Run browser tests on a local build, or on a deployed site with `BASE_URL=<url>`. On each PR, `.github/workflows/preview.yml` runs them on the Vercel preview
 
 ## Architecture
 
