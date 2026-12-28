@@ -31,7 +31,7 @@ export function MockupPlaceholder({
         {children ? (
           children
         ) : image ? (
-          <img src={image} alt={label || 'Screenshot'} className={styles.image} />
+          <img loading="lazy" src={image} alt={label || 'Screenshot'} className={styles.image} />
         ) : (
           <>
             <div className={styles.gradient} />

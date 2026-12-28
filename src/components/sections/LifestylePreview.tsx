@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { useTranslation, Trans } from 'react-i18next';
 import { Heading, Text, SerifItalic } from '../ui';
 import { AccentSquare } from '../ui';
-import lifestyleImage from '../../assets/screenshots/lifestyle.jpeg';
+import lifestyleImage from '../../assets/screenshots/lifestyle.webp';
 import styles from './LifestylePreview.module.css';
 
 interface LifestylePreviewProps {
@@ -23,7 +23,7 @@ export function LifestylePreview({ variant = 'default' }: LifestylePreviewProps)
           transition={{ duration: 0.6 }}
         >
           <div className={styles.imagePlaceholder}>
-            <img src={lifestyleImage} alt="iPad displaying PicBox in a home setting" className={styles.lifestyleImage} />
+            <img loading="lazy" src={lifestyleImage} alt="iPad displaying PicBox in a home setting" className={styles.lifestyleImage} />
           </div>
           <AccentSquare
             color="gold"

@@ -74,6 +74,7 @@ export function PhotoStyles() {
               {photoStyles.map(({ key, image }, index) => (
                 <img
                   key={key}
+                  loading="lazy"
                   src={image}
                   alt={t(`photoStyles.styles.${key}.name`)}
                   aria-hidden={index !== current}

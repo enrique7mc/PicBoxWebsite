@@ -13,7 +13,7 @@ export function FrameSlideshow({ images, label, kenBurns = false, clock }: Frame
   return (
     <div className={`${styles.slideshow} ${kenBurns ? styles.kenBurns : ''}`} role="img" aria-label={label}>
       {images.map((image) => (
-        <img key={image} src={image} alt="" className={styles.photo} />
+        <img key={image} loading="lazy" src={image} alt="" className={styles.photo} />
       ))}
       {clock && <span className={styles.clock}>{clock}</span>}
     </div>

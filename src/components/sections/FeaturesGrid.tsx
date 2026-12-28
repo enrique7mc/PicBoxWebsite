@@ -5,9 +5,9 @@ import { MockupPlaceholder, FrameSlideshow, AccentSquare, ImageComparisonSlider 
 import kenBurnsStreet from "../../assets/screenshots/ken-burns/street.webp";
 import kenBurnsPagoda from "../../assets/screenshots/ken-burns/pagoda.webp";
 import kenBurnsCouple from "../../assets/screenshots/ken-burns/couple.webp";
-import faceDetectionImage from "../../assets/screenshots/face-detection.jpg";
-import normalModeImage from "../../assets/screenshots/normal-mode.jpg";
-import darkModeImage from "../../assets/screenshots/dark-mode.jpg";
+import faceDetectionImage from "../../assets/screenshots/face-detection.webp";
+import normalModeImage from "../../assets/screenshots/normal-mode.webp";
+import darkModeImage from "../../assets/screenshots/dark-mode.webp";
 import styles from "./FeaturesGrid.module.css";
 
 const containerVariants = {
