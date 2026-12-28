@@ -72,3 +72,10 @@ test('the Ken Burns iPad moves its photos', async ({ page }) => {
   const start = await width();
   await expect.poll(width).toBeGreaterThan(start);
 });
+
+test('the Spanish FAQ has Spanish questions and answers', async ({ page }) => {
+  await page.goto('/es/faq');
+  await page.getByRole('button', { name: '¿PicBox funciona en Apple TV?' }).click();
+  await expect(page.getByText('PicBox funciona en Apple TV con tvOS 17.6 o posterior.')).toBeVisible();
+  await expect(page.getByRole('button', { name: /^(How|What|Can|Do|Does|Is) / })).toHaveCount(0);
+});
