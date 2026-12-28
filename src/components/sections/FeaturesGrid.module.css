@@ -30,12 +30,11 @@
   overflow: hidden;
 }
 
-/* Large cards - using CSS Grid like the hero section */
+/* Large cards - text above the iPad, so the iPad gets the full card width */
 .cardLarge {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
   gap: var(--space-xl);
-  align-items: center;
+  align-content: space-between;
 }
 
 .cardContent {
@@ -170,12 +169,7 @@
 
 @media (max-width: 968px) {
   .cardLarge {
-    grid-template-columns: 1fr;
     text-align: center;
-  }
-
-  .cardMockup {
-    order: 2;
   }
 
   .cardHorizontal {
@@ -196,6 +190,7 @@
   }
 
   .nightModeSlider {
+    width: 100%;
     max-width: 400px;
     margin: 0 auto;
   }

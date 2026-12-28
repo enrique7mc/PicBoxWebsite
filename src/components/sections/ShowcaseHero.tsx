@@ -36,6 +36,10 @@ export function ShowcaseHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
+          <a href="#photo-styles" className={styles.news}>
+            <Label>{t('showcaseHero.news')}</Label>
+          </a>
+
           <DisplayHeading className={styles.title}>
             <Trans i18nKey="showcaseHero.heading" ns="home">
               Your memories,

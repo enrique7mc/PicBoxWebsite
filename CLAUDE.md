@@ -41,7 +41,11 @@ PicBox Website is a React 19 + TypeScript landing site for PicBox, a digital pho
 
 Screenshots and images are stored in `src/assets/screenshots/`:
 - `hero.jpeg` - Main app screenshot (used in WaitlistHero and ShowcaseHero)
-- `ken-burns.jpeg` - Ken Burns effect demo (used in FeatureTeaser and FeaturesGrid)
+- `ken-burns.jpeg` - Ken Burns effect still (used in FeatureTeaser)
+- `ken-burns/` - Plain photos, without the app's clock. FeaturesGrid moves them with `FrameSlideshow`
+- `styles/` - One iPad capture for each photo style (used in PhotoStyles)
+- `tv/` - Apple TV captures, and the iPad next to the TV (used in TVShowcase)
+- `rooms/` - iPad in home settings (used in UseCases)
 - `face-detection.jpeg` - Face detection feature (used in FeatureTeaser and FeaturesGrid)
 - `auto-start.jpeg` - Auto-start feature (used in FeatureTeaser)
 - `lifestyle.jpeg` - iPad in home setting (used in LifestylePreview)

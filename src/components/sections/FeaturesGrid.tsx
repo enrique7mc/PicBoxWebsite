@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
 import { useTranslation, Trans } from "react-i18next";
 import { Heading, Text, Label, SerifItalic } from "../ui";
-import { MockupPlaceholder, AccentSquare, ImageComparisonSlider } from "../ui";
-import kenBurnsImage from "../../assets/screenshots/ken-burns.jpg";
+import { MockupPlaceholder, FrameSlideshow, AccentSquare, ImageComparisonSlider } from "../ui";
+import kenBurnsStreet from "../../assets/screenshots/ken-burns/street.webp";
+import kenBurnsPagoda from "../../assets/screenshots/ken-burns/pagoda.webp";
+import kenBurnsCouple from "../../assets/screenshots/ken-burns/couple.webp";
 import faceDetectionImage from "../../assets/screenshots/face-detection.jpg";
 import normalModeImage from "../../assets/screenshots/normal-mode.jpg";
 import darkModeImage from "../../assets/screenshots/dark-mode.jpg";
@@ -70,11 +72,14 @@ export function FeaturesGrid() {
               <Text muted>{t("featuresGrid.kenBurns.description")}</Text>
             </div>
             <div className={styles.cardMockup}>
-              <MockupPlaceholder
-                variant="ipad"
-                label="Ken Burns Demo"
-                image={kenBurnsImage}
-              />
+              <MockupPlaceholder variant="ipad">
+                <FrameSlideshow
+                  images={[kenBurnsStreet, kenBurnsPagoda, kenBurnsCouple]}
+                  label={t("featuresGrid.kenBurns.demoLabel")}
+                  kenBurns
+                  clock="9:41"
+                />
+              </MockupPlaceholder>
             </div>
           </motion.article>
 

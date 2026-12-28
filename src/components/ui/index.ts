@@ -6,3 +6,4 @@ export * from './MockupPlaceholder';
 export * from './ImageComparisonSlider';
 export * from './FAQItem';
 export * from './LanguageSwitcher';
+export * from './FrameSlideshow';

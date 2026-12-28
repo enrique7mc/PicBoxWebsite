@@ -29,9 +29,9 @@
 }
 
 .card {
-  padding: var(--space-xl);
   background-color: var(--color-bg);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
   transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
@@ -40,8 +40,14 @@
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
-.cardHeader {
-  margin-bottom: var(--space-md);
+.cardImage {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.cardText {
+  padding: var(--space-lg);
 }
 
 .cardTitle {

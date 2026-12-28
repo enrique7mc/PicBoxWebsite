@@ -58,6 +58,11 @@ const faqData = {
   ],
   compatibility: [
     {
+      question: "Does PicBox work on Apple TV?",
+      answer:
+        "Yes. PicBox runs on Apple TV with tvOS 17.6 or later. It plays albums from your iCloud photo library with the same photo styles, Ken Burns effect, clock, and weather. Night Mode and Auto-Start are on iPhone and iPad only.",
+    },
+    {
       question: "Does PicBox work on iPhone?",
       answer:
         "Yes, PicBox works on iPhone. However, for the best photo frame experience, we recommend using an iPad. The larger screen makes iPads ideal for displaying your memories.",
@@ -74,6 +79,11 @@ const faqData = {
     },
   ],
   features: [
+    {
+      question: "What are photo styles?",
+      answer:
+        "A photo style is how PicBox shows each photo. Version 1.6 added eight: Instant Print, Gallery Mat, Color Glow, Postcard, Film, Instant Print Pile, Smart Pair, and Mosaic Wall. They are part of Premium. Fill, Fit, and Fit (Blurred) are free. To choose one, open Settings > Photo Style in PicBox.",
+    },
     {
       question: "How does the Ken Burns effect work?",
       answer:
@@ -108,6 +118,11 @@ const faqData = {
     },
   ],
   purchase: [
+    {
+      question: "Do I need to buy PicBox again for Apple TV?",
+      answer:
+        "No. One Premium purchase unlocks PicBox on your iPad, iPhone, and Apple TV when they use the same Apple Account.",
+    },
     {
       question: "Is there a subscription?",
       answer:

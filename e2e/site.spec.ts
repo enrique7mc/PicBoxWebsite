@@ -55,3 +55,20 @@ for (const { path, en, es } of PAGES) {
     });
   });
 }
+
+test('a visitor can pick a photo style', async ({ page }) => {
+  await page.goto('/');
+  const gallery = page.locator('#photo-styles');
+  await gallery.getByRole('button', { name: 'Mosaic Wall' }).click();
+  await expect(gallery.getByRole('button', { pressed: true })).toHaveText('Mosaic Wall');
+  await expect(gallery.getByRole('img', { name: 'Mosaic Wall' })).toHaveCSS('opacity', '1');
+  await expect(gallery.getByText('Four photos at once')).toBeVisible();
+});
+
+test('the Ken Burns iPad moves its photos', async ({ page }) => {
+  await page.goto('/');
+  const photo = page.getByRole('img', { name: 'iPad showing photos that slowly pan and zoom' }).locator('img').first();
+  const width = async () => (await photo.boundingBox())!.width;
+  const start = await width();
+  await expect.poll(width).toBeGreaterThan(start);
+});

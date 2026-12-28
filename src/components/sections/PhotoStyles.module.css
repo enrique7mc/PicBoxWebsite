@@ -1,0 +1,144 @@
+.section {
+  padding: var(--space-4xl) var(--content-padding);
+  background-color: var(--color-bg-alt);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.header {
+  max-width: 640px;
+  margin-bottom: var(--space-2xl);
+}
+
+.label {
+  display: block;
+  margin-bottom: var(--space-sm);
+  color: var(--color-accent-2);
+}
+
+.title {
+  line-height: 1.15;
+  margin-bottom: var(--space-sm);
+}
+
+.subtitle {
+  max-width: 520px;
+}
+
+.showcase {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+
+.stage .ipad {
+  max-width: none;
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 800ms ease;
+}
+
+.photoCurrent {
+  opacity: 1;
+}
+
+.names {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.name {
+  padding: 0.2rem 0;
+  border: none;
+  background: none;
+  font-family: var(--font-serif);
+  font-size: var(--text-3xl);
+  line-height: 1.2;
+  text-align: left;
+  color: var(--color-text-muted);
+  opacity: 0.6;
+  cursor: pointer;
+  transition: color var(--transition-base), opacity var(--transition-base);
+}
+
+.name:hover {
+  opacity: 1;
+}
+
+.name[aria-pressed='true'] {
+  color: var(--color-text);
+  font-style: italic;
+  opacity: 1;
+}
+
+/* Room for the longest description, so the page does not move when the style changes */
+.description {
+  min-height: 3.2em;
+  margin: var(--space-md) 0 var(--space-sm);
+}
+
+@media (max-width: 968px) {
+  .header {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .subtitle {
+    margin: 0 auto;
+  }
+
+  .showcase {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .stage {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .picker {
+    text-align: center;
+  }
+
+  .description {
+    min-height: 4.8em;
+  }
+
+  .names {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .name {
+    padding: 0.5rem 0.875rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    opacity: 1;
+  }
+
+  .name[aria-pressed='true'] {
+    border-color: var(--color-text);
+    background: var(--color-text);
+    color: var(--color-bg);
+    font-style: normal;
+  }
+}

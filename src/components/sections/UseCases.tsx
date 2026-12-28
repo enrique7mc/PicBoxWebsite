@@ -1,9 +1,18 @@
 import { motion } from 'framer-motion';
 import { useTranslation, Trans } from 'react-i18next';
 import { Heading, Text, SerifItalic } from '../ui';
-import { AccentDot } from '../ui';
+import officeImage from '../../assets/screenshots/rooms/office.webp';
+import entrywayImage from '../../assets/screenshots/rooms/entryway.webp';
+import livingRoomImage from '../../assets/screenshots/rooms/living-room.webp';
+import nightstandImage from '../../assets/screenshots/rooms/nightstand.webp';
 import styles from './UseCases.module.css';
 
+const useCases = [
+  { key: 'family', image: livingRoomImage },
+  { key: 'homeOffice', image: officeImage },
+  { key: 'entryway', image: entrywayImage },
+  { key: 'nightstand', image: nightstandImage },
+] as const;
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -26,25 +35,6 @@ const itemVariants = {
 
 export function UseCases() {
   const { t } = useTranslation('home');
-
-  const useCases = [
-    {
-      title: t('useCases.cases.homeOffice.title'),
-      description: t('useCases.cases.homeOffice.description'),
-    },
-    {
-      title: t('useCases.cases.kitchen.title'),
-      description: t('useCases.cases.kitchen.description'),
-    },
-    {
-      title: t('useCases.cases.family.title'),
-      description: t('useCases.cases.family.description'),
-    },
-    {
-      title: t('useCases.cases.nightstand.title'),
-      description: t('useCases.cases.nightstand.description'),
-    },
-  ];
 
   return (
     <section className={styles.section}>
@@ -73,18 +63,13 @@ export function UseCases() {
           whileInView="visible"
           viewport={{ once: true, margin: '-50px' }}
         >
-          {useCases.map((useCase, index) => (
-            <motion.article key={index} className={styles.card} variants={itemVariants}>
-              <div className={styles.cardHeader}>
-                <AccentDot
-                  color={index % 3 === 0 ? 'gold' : index % 3 === 1 ? 'sage' : 'rose'}
-                  size={10}
-                />
+          {useCases.map(({ key, image }) => (
+            <motion.article key={key} className={styles.card} variants={itemVariants}>
+              <img src={image} alt="" loading="lazy" className={styles.cardImage} />
+              <div className={styles.cardText}>
+                <Text className={styles.cardTitle}>{t(`useCases.cases.${key}.title`)}</Text>
+                <Text size="sm" muted>{t(`useCases.cases.${key}.description`)}</Text>
               </div>
-              <Text className={styles.cardTitle}>{useCase.title}</Text>
-              <Text size="sm" muted>
-                {useCase.description}
-              </Text>
             </motion.article>
           ))}
         </motion.div>

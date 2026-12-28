@@ -3,7 +3,9 @@ import { PageWrapper } from '../components/layout';
 import { SEO } from '../components/SEO';
 import {
   ShowcaseHero,
+  PhotoStyles,
   FeaturesGrid,
+  TVShowcase,
   LifestylePreview,
   UseCases,
   Testimonial,
@@ -20,7 +22,9 @@ export function ShowcasePage() {
         description={t('seo.showcase.description', 'PicBox transforms your iPad into a beautiful digital photo frame. Features cinematic Ken Burns effects, smart face detection, and seamless photo library integration.')}
       />
       <ShowcaseHero />
+      <PhotoStyles />
       <FeaturesGrid />
+      <TVShowcase />
       <LifestylePreview />
       <UseCases />
       <Testimonial />

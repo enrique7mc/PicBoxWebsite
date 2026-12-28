@@ -6,7 +6,8 @@
   },
   "showcaseHero": {
     "heading": "Bring your memories to life",
-    "subtitle": "Transform your iPad into a stunning digital photo frame with cinematic effects and intelligent framing."
+    "subtitle": "Turn your iPad or Apple TV into a stunning digital photo frame with cinematic effects and intelligent framing.",
+    "news": "New in 1.6: eight photo styles"
   },
   "valueProp": {
     "description": "Transform your iPad into a stunning digital photo frame with <cinematic>cinematic</cinematic> Ken Burns effects and intelligent face detection that keeps your loved ones perfectly framed. No subscriptions, no cloud dependency—just your photos, beautifully displayed."
@@ -55,12 +56,53 @@
       "afterAlt": "Dark display mode"
     }
   },
+  "photoStyles": {
+    "label": "New in 1.6",
+    "heading": "Eight new ways to <em>show</em> a photo",
+    "subtitle": "Turn your slideshow into prints, postcards, old film, or a whole wall of photos. Pick a style to see it.",
+    "premium": "The eight new styles are part of Premium. Fill, Fit, and Fit (Blurred) are free.",
+    "styles": {
+      "postcard": {
+        "name": "Postcard",
+        "description": "Your photo on a postcard, with a stamp and a postmark that shows when it was taken."
+      },
+      "instantPrint": {
+        "name": "Instant Print",
+        "description": "A square print on a tilted white card, with the date written below."
+      },
+      "film": {
+        "name": "Film",
+        "description": "An old film print, with grain, a light leak, and an orange date stamp."
+      },
+      "mosaicWall": {
+        "name": "Mosaic Wall",
+        "description": "Four photos at once, changing one at a time."
+      },
+      "galleryMat": {
+        "name": "Gallery Mat",
+        "description": "The whole photo, matted and framed on a gallery wall."
+      },
+      "smartPair": {
+        "name": "Smart Pair",
+        "description": "Two portrait photos side by side, so they fill the screen."
+      },
+      "instantPrintPile": {
+        "name": "Instant Print Pile",
+        "description": "Prints drop onto a desk, one after another."
+      },
+      "colorGlow": {
+        "name": "Color Glow",
+        "description": "The whole photo, on a background lit by its own colors."
+      }
+    }
+  },
   "featuresGrid": {
     "heading": "Everything you need for a perfect display",
     "kenBurns": {
       "label": "Cinematic",
       "title": "Ken Burns Effect",
-      "description": "Subtle pan and zoom brings your photos to life with elegant, documentary-style motion that captivates without distracting."
+      "description": "Subtle pan and zoom brings your photos to life with elegant, documentary-style motion that captivates without distracting.",
+      "demoLabel": "iPad showing photos that slowly pan and zoom"
     },
     "faceDetection": {
       "label": "Intelligent",
@@ -90,6 +132,28 @@
       }
     }
   },
+  "tvShowcase": {
+    "label": "Apple TV",
+    "heading": "Your photos on the <em>big screen</em>",
+    "subtitle": "PicBox is on Apple TV too. Pick an album, and the biggest screen in your home becomes a photo frame.",
+    "tvLabel": "PicBox on Apple TV, showing Mosaic Wall, Film, and full-screen photos",
+    "ipadLabel": "PicBox on iPad, showing a postcard",
+    "points": {
+      "styles": {
+        "title": "Everything you like",
+        "description": "The same eight photo styles, Ken Burns effect, clock, and weather."
+      },
+      "library": {
+        "title": "Your own albums",
+        "description": "Play any album from your iCloud photo library."
+      },
+      "purchase": {
+        "title": "One purchase",
+        "description": "Buy Premium once. It unlocks on your iPad, iPhone, and Apple TV."
+      }
+    },
+    "requirement": "Requires tvOS 17.6 or later."
+  },
   "lifestylePreview": {
     "waitlist": {
       "heading": "Imagine it in <your>your</your> home",
@@ -108,10 +172,6 @@
         "title": "Home office companion",
         "description": "Keep family memories close while you work from home."
       },
-      "kitchen": {
-        "title": "Kitchen countertop display",
-        "description": "Brighten up your kitchen with rotating family photos."
-      },
       "family": {
         "title": "Family photo showcase",
         "description": "Turn any room into a gallery of your best moments."
@@ -119,6 +179,10 @@
       "nightstand": {
         "title": "Nightstand companion",
         "description": "Wake up to your favorite memories with Night Mode."
+      },
+      "entryway": {
+        "title": "Entryway welcome",
+        "description": "Greet everyone who walks in with a favorite photo."
       }
     }
   },
@@ -128,7 +192,7 @@
     "role": "Early Beta Tester"
   },
   "finalCta": {
-    "heading": "Ready to transform your iPad?",
+    "heading": "Ready to transform your iPad or TV?",
     "features": {
       "noSubscription": "No subscription required",
       "worksOffline": "Works offline",
