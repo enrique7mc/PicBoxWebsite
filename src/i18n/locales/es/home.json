@@ -112,7 +112,7 @@
     "nightMode": {
       "label": "Considerado",
       "title": "Modo Nocturno",
-      "description": "Atenúa y da tinte automáticamente la pantalla por la noche, protegiendo tu sueño mientras mantiene los recuerdos visibles.",
+      "description": "En tu iPad o iPhone, una pantalla tenue y cálida protege tu sueño y mantiene visibles tus recuerdos.",
       "sliderBefore": "Normal",
       "sliderAfter": "Nocturno"
     },

@@ -1,10 +1,12 @@
 /*
  * Loops through exactly three photos, 8 seconds each, with a 1.5 second fade.
  * Each photo is on screen for 9.5 of the 24 seconds: 9.5 / 24 = 39.58%.
+ * A new photo fades in on top of the old one, so the black background never shows.
  */
 .slideshow {
   position: absolute;
   inset: 0;
+  isolation: isolate;
   overflow: hidden;
   background: #000;
 }
@@ -16,12 +18,12 @@
   height: 100%;
   object-fit: cover;
   opacity: 0;
-  animation: show 24s linear infinite;
+  animation: show 24s linear infinite, raise 24s linear infinite;
 }
 
 /* The app zooms between 1 and 1.15. At 1.15, a pan above 7.5% would show an edge. */
 .kenBurns .photo {
-  animation-name: show, move;
+  animation-name: show, raise, move;
   will-change: transform, opacity;
 }
 
@@ -44,6 +46,7 @@
 
 .clock {
   position: absolute;
+  z-index: 2;
   bottom: 6%;
   left: 5%;
   padding: 0.35em 0.5em;
@@ -60,12 +63,23 @@
     opacity: 0;
   }
   6.25%,
-  33.33% {
+  39.58% {
     opacity: 1;
   }
-  39.58%,
+  39.59%,
   100% {
     opacity: 0;
+  }
+}
+
+@keyframes raise {
+  0%,
+  6.25% {
+    z-index: 1;
+  }
+  6.26%,
+  100% {
+    z-index: 0;
   }
 }
 

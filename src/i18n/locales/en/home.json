@@ -112,7 +112,7 @@
     "nightMode": {
       "label": "Thoughtful",
       "title": "Night Mode",
-      "description": "Automatically dims and warms the display at night, protecting your sleep while keeping memories visible.",
+      "description": "On your iPad or iPhone, a warm, dim display protects your sleep and keeps your memories visible.",
       "sliderBefore": "Normal",
       "sliderAfter": "Night"
     },
