@@ -19,6 +19,17 @@
   position: relative;
 }
 
+.news {
+  display: inline-block;
+  margin-bottom: var(--space-md);
+  color: var(--color-accent-2);
+}
+
+.news:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
 .title {
   margin-bottom: var(--space-lg);
   line-height: 1.05;
@@ -113,6 +124,11 @@
 }
 
 @media (max-width: 480px) {
+  /* It would cover the clock in the photo */
+  .accentMockup2 {
+    display: none;
+  }
+
   .hero {
     min-height: auto;
     padding-top: var(--space-2xl);

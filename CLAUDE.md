@@ -40,11 +40,17 @@ PicBox Website is a React 19 + TypeScript landing site for PicBox, a digital pho
 ## Assets
 
 Screenshots and images are stored in `src/assets/screenshots/`:
-- `hero.jpeg` - Main app screenshot (used in WaitlistHero and ShowcaseHero)
-- `ken-burns.jpeg` - Ken Burns effect demo (used in FeatureTeaser and FeaturesGrid)
-- `face-detection.jpeg` - Face detection feature (used in FeatureTeaser and FeaturesGrid)
+- `hero.webp` - Main app screenshot (used in WaitlistHero and ShowcaseHero)
+- `ken-burns.jpeg` - Ken Burns effect still (used in FeatureTeaser)
+- `ken-burns/` - Plain photos, without the app's clock. FeaturesGrid moves them with `FrameSlideshow`
+- `styles/` - One iPad capture for each photo style (used in PhotoStyles)
+- `tv/` - Apple TV captures, and the iPad next to the TV (used in TVShowcase)
+- `rooms/` - iPad in home settings (used in UseCases)
+- `face-detection.webp` - Face detection feature (used in FeatureTeaser and FeaturesGrid)
 - `auto-start.jpeg` - Auto-start feature (used in FeatureTeaser)
-- `lifestyle.jpeg` - iPad in home setting (used in LifestylePreview)
+- `lifestyle.webp` - iPad in home setting (used in LifestylePreview)
+
+Before you add an image, resize it to about twice its largest displayed width and save it as WebP (quality 82). Use `loading="lazy"` on every image below the hero.
 
 The `MockupPlaceholder` component accepts an `image` prop to display screenshots within the iPad frame mockup.
 
@@ -78,10 +84,3 @@ Use viewport screenshots instead, or resize the page to a smaller dimension befo
 3. Copy your waitlist ID from the dashboard
 4. Create `.env` file from `.env.example` and add your waitlist ID
 5. Test the form - without the ID, it runs in demo mode with simulated responses
-
-### Image Optimization
-
-The current screenshots are quite large (especially lifestyle.jpeg at ~8MB). Consider:
-- Compressing images with ImageOptim, Squoosh, or similar tools
-- Converting to WebP format for better compression
-- Using responsive images with srcset for different screen sizes

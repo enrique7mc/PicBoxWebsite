@@ -20,6 +20,172 @@
     "tips": "Consejos y Trucos",
     "stillQuestions": "¿Aún Tienes Preguntas?"
   },
+  "intros": {
+    "troubleshooting": "¿Tienes problemas? Revisa estas soluciones comunes.",
+    "tips": "Aprovecha mejor tu experiencia con PicBox."
+  },
+  "items": {
+    "gettingStarted": [
+      {
+        "question": "¿Cómo empiezo a usar PicBox?",
+        "answer": "Descarga PicBox desde el App Store, permite el acceso a tu fototeca, selecciona el álbum o las fotos que quieres mostrar y toca reproducir. Tu iPad se convierte al instante en un hermoso marco de fotos digital."
+      },
+      {
+        "question": "¿Cuál es la mejor forma de usar mi iPad como marco de fotos?",
+        "answer": "Usa un soporte que mantenga tu iPad en un ángulo cómodo para verlo. Activa Acceso Guiado en Configuración para evitar toques accidentales y deja tu iPad conectado a la corriente para que la pantalla siga encendida."
+      },
+      {
+        "question": "¿Cómo agrego fotos a PicBox?",
+        "answer": "PicBox muestra las fotos directamente desde tu fototeca. Solo organiza tus fotos favoritas en álbumes en la app Fotos y luego selecciona esos álbumes en PicBox para incluirlos en tu presentación."
+      }
+    ],
+    "automation": [
+      {
+        "question": "¿Cómo funciona el Inicio Automático?",
+        "answer": "Si lo activas y tienes PicBox abierto, tu última presentación comienza automáticamente cuando conectas tu iPad a la corriente. Es ideal para tener un marco de fotos sin tocar nada."
+      },
+      {
+        "question": "¿Puedo usar Atajos para automatizar PicBox?",
+        "answer": "¡Sí! PicBox se integra con la app Atajos de Apple. Puedes iniciar presentaciones, cambiar de álbum o controlar la reproducción con automatizaciones personalizadas y comandos de voz de Siri."
+      },
+      {
+        "question": "¿Puedo programar cuándo funciona PicBox?",
+        "answer": "Usa la app Atajos para crear automatizaciones por horario. Puedes programar PicBox para que empiece en la mañana y se detenga en la noche, o para que funcione solo ciertos días."
+      }
+    ],
+    "privacy": [
+      {
+        "question": "¿Mis fotos salen de mi dispositivo?",
+        "answer": "No. PicBox procesa tus fotos en tu iPad y nunca las sube. Si usas Fotos en iCloud, Apple descarga tus propias fotos a tu iPad cuando hace falta. Cuando PicBox muestra dónde se tomó una foto, envía solo esa ubicación a Apple para buscar el nombre del lugar."
+      },
+      {
+        "question": "¿La detección de rostros se hace en el dispositivo?",
+        "answer": "Sí. Toda la detección de rostros ocurre directamente en tu iPad con Vision, la tecnología de Apple que funciona en el dispositivo. Los datos faciales nunca se envían a ningún lado."
+      },
+      {
+        "question": "¿Qué datos usa la función del clima?",
+        "answer": "El indicador del clima envía la ubicación de tu dispositivo a WeatherKit, de Apple, para obtener las condiciones locales. Nosotros nunca recibimos tu ubicación."
+      }
+    ],
+    "compatibility": [
+      {
+        "question": "¿PicBox funciona en Apple TV?",
+        "answer": "Sí. PicBox funciona en Apple TV con tvOS 17.6 o posterior. Reproduce álbumes de tu fototeca de iCloud con los mismos estilos de foto, el efecto Ken Burns, el reloj y el clima. El Modo Nocturno y el Inicio Automático solo están disponibles en iPhone y iPad."
+      },
+      {
+        "question": "¿PicBox funciona en iPhone?",
+        "answer": "Sí, PicBox funciona en iPhone. Sin embargo, para la mejor experiencia como marco de fotos, recomendamos usar un iPad. Su pantalla más grande es ideal para mostrar tus recuerdos."
+      },
+      {
+        "question": "¿Qué modelos de iPad son compatibles?",
+        "answer": "PicBox funciona en todos los iPad con iPadOS 16 o posterior: iPad (5.ª generación y posteriores), iPad mini (5.ª generación y posteriores), iPad Air (3.ª generación y posteriores) y todos los iPad Pro."
+      },
+      {
+        "question": "¿Funciona en iPads más antiguos?",
+        "answer": "Sí, si tu iPad tiene iPadOS 16 o posterior. Eso incluye modelos de 2017, como el iPad (5.ª generación), e incluso el primer iPad Pro, de 2015. Para revisar el tuyo, abre Configuración > General > Información. Los iPad que no se pueden actualizar a iPadOS 16 no son compatibles."
+      }
+    ],
+    "features": [
+      {
+        "question": "¿Qué son los estilos de foto?",
+        "answer": "Un estilo de foto es la forma en que PicBox muestra cada foto. La versión 1.6 agregó ocho: Foto instantánea, Paspartú, Brillo de color, Postal, Película, Pila de fotos instantáneas, Par inteligente y Muro de mosaico. Son parte de Premium. Rellenar, Ajustar y Ajustar (difuminado) son gratis. Para elegir uno, abre Configuración > Estilo de foto en PicBox."
+      },
+      {
+        "question": "¿Cómo funciona el efecto Ken Burns?",
+        "answer": "El efecto Ken Burns agrega un desplazamiento y un zoom sutiles a tus fotos. Ese movimiento suave da vida a las imágenes fijas."
+      },
+      {
+        "question": "¿Cómo mantiene la detección de rostros las caras dentro del cuadro?",
+        "answer": "PicBox detecta los rostros en tus fotos y ajusta el recorte y el movimiento para mantenerlos centrados durante las transiciones y el efecto Ken Burns. Así, tus seres queridos nunca quedan cortados."
+      },
+      {
+        "question": "¿Cómo funciona el Modo Nocturno?",
+        "answer": "El Modo Nocturno atenúa la pantalla y ajusta los colores para reducir la fatiga visual y no interrumpir tu sueño. Puedes activarlo manualmente cuando quieras una pantalla más suave y cálida."
+      }
+    ],
+    "performance": [
+      {
+        "question": "¿PicBox afecta la salud de la batería de mi iPad?",
+        "answer": "Usar PicBox con el iPad conectado a la corriente no daña la batería. Los iPad modernos tienen protecciones integradas. En usos prolongados, la gestión de batería de Apple mantiene tu iPad en buen estado."
+      },
+      {
+        "question": "¿Puedo usar PicBox con batería?",
+        "answer": "Sí, aunque recomendamos conectarlo a la corriente para obtener mejores resultados. Con batería, PicBox optimiza el rendimiento para que dure más, pero tener la pantalla siempre encendida la agota más rápido."
+      },
+      {
+        "question": "¿La pantalla permanece encendida todo el tiempo?",
+        "answer": "PicBox evita que tu iPad entre en reposo mientras la presentación está activa. La pantalla sigue encendida hasta que detienes la presentación o sales de la app."
+      }
+    ],
+    "purchase": [
+      {
+        "question": "¿Tengo que comprar PicBox otra vez para Apple TV?",
+        "answer": "No. Una sola compra de Premium desbloquea PicBox en tu iPad, iPhone y Apple TV cuando usan la misma cuenta de Apple."
+      },
+      {
+        "question": "¿Hay una suscripción?",
+        "answer": "No hay suscripciones. PicBox es una compra única que te da acceso completo a todas las funciones para siempre, incluidas las actualizaciones futuras."
+      },
+      {
+        "question": "¿Qué incluye la compra?",
+        "answer": "Todo. Todas las funciones, todas las transiciones, todas las opciones de personalización y todas las actualizaciones futuras están incluidas en un solo precio."
+      },
+      {
+        "question": "¿Cómo obtengo soporte?",
+        "answer": "Escríbenos a support@xemc.dev. Con gusto te ayudamos con la configuración, la solución de problemas o las sugerencias de funciones."
+      }
+    ],
+    "photos": [
+      {
+        "question": "¿Cuántas fotos puede mostrar PicBox?",
+        "answer": "No hay límite. PicBox puede recorrer toda tu fototeca si quieres. Para la mejor experiencia, recomendamos crear álbumes con tus recuerdos favoritos."
+      },
+      {
+        "question": "¿Puedo crear varias presentaciones?",
+        "answer": "Sí. Puedes guardar distintas configuraciones con diferentes álbumes, estilos de transición y tiempos. Cambia entre ellas fácilmente desde la pantalla principal."
+      },
+      {
+        "question": "¿Qué formatos de foto son compatibles?",
+        "answer": "PicBox es compatible con todos los formatos de tu fototeca, como JPEG, HEIC, PNG y Live Photos. Las fotos RAW también son compatibles si aparecen en tu fototeca."
+      }
+    ],
+    "troubleshooting": [
+      {
+        "question": "PicBox no se inicia automáticamente",
+        "answer": "Asegúrate de que el Inicio Automático esté activado en la configuración de PicBox. Revisa que los permisos de automatización de Atajos estén concedidos en Configuración > Atajos > Automatización. Si usas Acceso Guiado, es posible que debas configurarlo para permitir la automatización."
+      },
+      {
+        "question": "Mis fotos no aparecen",
+        "answer": "Verifica que PicBox tenga permiso para acceder a tu fototeca en Configuración > Privacidad > Fotos. Asegúrate de que los álbumes que seleccionaste tengan fotos. Prueba con otro álbum."
+      },
+      {
+        "question": "El clima no aparece",
+        "answer": "Revisa que los servicios de ubicación estén activados para PicBox en Configuración > Privacidad > Localización. La función del clima necesita conexión a internet para obtener las condiciones actuales."
+      },
+      {
+        "question": "La pantalla se apaga",
+        "answer": "Asegúrate de que la presentación se esté reproduciendo y no esté en pausa. Revisa Configuración > Pantalla y brillo > Bloqueo automático y considera usar Acceso Guiado si dedicas el iPad a marco de fotos."
+      }
+    ],
+    "tips": [
+      {
+        "question": "Soportes y montajes recomendados",
+        "answer": "Busca soportes con ángulo ajustable y base firme. Para montarlo en la pared, considera un montaje delgado con acceso fácil al cargador. Los soportes magnéticos son muy prácticos para quitar el iPad rápido cuando lo necesitas."
+      },
+      {
+        "question": "Cómo organizar mejor tus álbumes",
+        "answer": "Crea en Fotos álbumes dedicados a tu marco. Elige entre 50 y 200 de tus mejores fotos para tener variedad sin repeticiones. También puedes crear álbumes por temporada y cambiarlos durante el año."
+      },
+      {
+        "question": "Automatizar con Atajos",
+        "answer": "Configura automatizaciones para iniciar PicBox al conectar el iPad, detenerlo a la hora de dormir o cambiar de álbum según el día. Combínalas con los modos de Enfoque para una experiencia totalmente automática."
+      },
+      {
+        "question": "Aprovecha al máximo el Modo Nocturno",
+        "answer": "El Modo Nocturno funciona mejor cuando tu iPad está en una recámara o en la sala. Actívalo al anochecer para reducir la exposición a la luz azul. Ajusta el nivel de atenuación a tu gusto para verlo con comodidad."
+      }
+    ]
+  },
   "contact": {
     "text": "Nos encantaría saber de ti. Contáctanos en",
     "email": "support@xemc.dev"

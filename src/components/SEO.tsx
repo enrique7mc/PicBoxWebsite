@@ -73,7 +73,7 @@ export function SEO({
     '@type': 'SoftwareApplication',
     name: SITE_NAME,
     applicationCategory: 'PhotographyApplication',
-    operatingSystem: 'iOS, iPadOS',
+    operatingSystem: 'iOS, iPadOS, tvOS',
     offers: {
       '@type': 'Offer',
       price: '0',

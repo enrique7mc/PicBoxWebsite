@@ -4,9 +4,9 @@ import { useTranslation, Trans } from 'react-i18next';
 import { DisplayHeading, Label, SerifItalic } from '../ui';
 import { AccentSquare } from '../ui';
 import { MockupPlaceholder } from '../ui';
-import heroImage1 from '../../assets/screenshots/hero.jpg';
-import heroImage2 from '../../assets/screenshots/hero-2.jpg';
-import heroImage3 from '../../assets/screenshots/hero-3.jpg';
+import heroImage1 from '../../assets/screenshots/hero.webp';
+import heroImage2 from '../../assets/screenshots/hero-2.webp';
+import heroImage3 from '../../assets/screenshots/hero-3.webp';
 import styles from './WaitlistHero.module.css';
 
 const heroImages = [heroImage1, heroImage2, heroImage3];

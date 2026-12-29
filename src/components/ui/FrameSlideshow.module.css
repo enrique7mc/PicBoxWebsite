@@ -1,0 +1,104 @@
+/*
+ * Loops through exactly three photos, 8 seconds each, with a 1.5 second fade.
+ * Each photo is on screen for 9.5 of the 24 seconds: 9.5 / 24 = 39.58%.
+ * A new photo fades in on top of the old one, so the black background never shows.
+ */
+.slideshow {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  background: #000;
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: show 24s linear infinite, raise 24s linear infinite;
+}
+
+/* The app zooms between 1 and 1.15. At 1.15, a pan above 7.5% would show an edge. */
+.kenBurns .photo {
+  animation-name: show, raise, move;
+  will-change: transform, opacity;
+}
+
+.photo:nth-child(1) {
+  --from: translate(0, 0) scale(1);
+  --to: translate(-5%, 4%) scale(1.15);
+}
+
+.photo:nth-child(2) {
+  --from: translate(4%, -7%) scale(1.15);
+  --to: translate(0, 0) scale(1);
+  animation-delay: 8s;
+}
+
+.photo:nth-child(3) {
+  --from: translate(0, 0) scale(1);
+  --to: translate(5%, 5%) scale(1.15);
+  animation-delay: 16s;
+}
+
+.clock {
+  position: absolute;
+  z-index: 2;
+  bottom: 6%;
+  left: 5%;
+  padding: 0.35em 0.5em;
+  border-radius: 0.3em;
+  background: rgba(120, 120, 120, 0.45);
+  color: #fff;
+  font-size: clamp(0.875rem, 2vw, 1.25rem);
+  font-weight: 300;
+  line-height: 1;
+}
+
+@keyframes show {
+  0% {
+    opacity: 0;
+  }
+  6.25%,
+  39.58% {
+    opacity: 1;
+  }
+  39.59%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes raise {
+  0%,
+  6.25% {
+    z-index: 1;
+  }
+  6.26%,
+  100% {
+    z-index: 0;
+  }
+}
+
+@keyframes move {
+  0% {
+    transform: var(--from);
+  }
+  39.58%,
+  100% {
+    transform: var(--to);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideshow .photo {
+    animation: none;
+  }
+
+  .photo:nth-child(1) {
+    opacity: 1;
+  }
+}

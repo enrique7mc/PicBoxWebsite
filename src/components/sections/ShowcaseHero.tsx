@@ -5,9 +5,9 @@ import { DisplayHeading, Text, Label, SerifItalic } from '../ui';
 import { LinkButton } from '../ui';
 import { MockupPlaceholder } from '../ui';
 import { AccentSquare } from '../ui';
-import heroImage1 from '../../assets/screenshots/hero.jpg';
-import heroImage2 from '../../assets/screenshots/hero-2.jpg';
-import heroImage3 from '../../assets/screenshots/hero-3.jpg';
+import heroImage1 from '../../assets/screenshots/hero.webp';
+import heroImage2 from '../../assets/screenshots/hero-2.webp';
+import heroImage3 from '../../assets/screenshots/hero-3.webp';
 import styles from './ShowcaseHero.module.css';
 
 const heroImages = [heroImage1, heroImage2, heroImage3];
@@ -36,6 +36,10 @@ export function ShowcaseHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
+          <a href="#photo-styles" className={styles.news}>
+            <Label>{t('showcaseHero.news')}</Label>
+          </a>
+
           <DisplayHeading className={styles.title}>
             <Trans i18nKey="showcaseHero.heading" ns="home">
               Your memories,
@@ -96,6 +100,7 @@ export function ShowcaseHero() {
             <AnimatePresence>
               <motion.img
                 key={currentIndex}
+                fetchPriority="high"
                 src={heroImages[currentIndex]}
                 alt="PicBox app screenshot"
                 initial={{ opacity: 0 }}

@@ -4,9 +4,9 @@ import { Heading, Text, Label, SerifItalic } from '../ui';
 import { MockupPlaceholder, ImageComparisonSlider } from '../ui';
 import { AccentDot } from '../ui';
 import kenBurnsImage from '../../assets/screenshots/ken-burns.jpg';
-import faceDetectionImage from '../../assets/screenshots/face-detection.jpg';
-import normalModeImage from '../../assets/screenshots/normal-mode.jpg';
-import darkModeImage from '../../assets/screenshots/dark-mode.jpg';
+import faceDetectionImage from '../../assets/screenshots/face-detection.webp';
+import normalModeImage from '../../assets/screenshots/normal-mode.webp';
+import darkModeImage from '../../assets/screenshots/dark-mode.webp';
 import styles from './FeatureTeaser.module.css';
 
 

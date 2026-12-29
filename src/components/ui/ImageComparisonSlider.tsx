@@ -100,7 +100,7 @@ export function ImageComparisonSlider({
     >
       {/* After image (full, behind) */}
       <div className={styles.imageWrapper}>
-        <img src={afterImage} alt={afterAlt} className={styles.image} draggable={false} />
+        <img loading="lazy" src={afterImage} alt={afterAlt} className={styles.image} draggable={false} />
       </div>
 
       {/* Before image (clipped) */}
@@ -108,7 +108,7 @@ export function ImageComparisonSlider({
         className={styles.imageWrapper}
         style={{ clipPath: `inset(0 ${100 - sliderPosition}% 0 0)` }}
       >
-        <img src={beforeImage} alt={beforeAlt} className={styles.image} draggable={false} />
+        <img loading="lazy" src={beforeImage} alt={beforeAlt} className={styles.image} draggable={false} />
       </div>
 
       {/* Divider */}

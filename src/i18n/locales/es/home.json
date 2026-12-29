@@ -6,7 +6,8 @@
   },
   "showcaseHero": {
     "heading": "Dale vida a tus recuerdos",
-    "subtitle": "Transforma tu iPad en un impresionante marco de fotos digital con efectos cinematográficos y encuadre inteligente."
+    "subtitle": "Convierte tu iPad o Apple TV en un impresionante marco de fotos digital con efectos cinematográficos y encuadre inteligente.",
+    "news": "Nuevo en 1.6: ocho estilos de foto"
   },
   "valueProp": {
     "description": "Transforma tu iPad en un impresionante marco de fotos digital con efectos Ken Burns <cinematic>cinematográficos</cinematic> y detección inteligente de rostros que mantiene a tus seres queridos perfectamente encuadrados. Sin suscripciones, sin dependencia de la nube—solo tus fotos, bellamente mostradas."
@@ -55,12 +56,53 @@
       "afterAlt": "Modo de visualización oscuro"
     }
   },
+  "photoStyles": {
+    "label": "Nuevo en 1.6",
+    "heading": "Ocho nuevas formas de <em>mostrar</em> una foto",
+    "subtitle": "Convierte tu presentación en fotos instantáneas, postales, película antigua o todo un muro de fotos. Elige un estilo para verlo.",
+    "premium": "Los ocho estilos nuevos son parte de Premium. Rellenar, Ajustar y Ajustar (difuminado) son gratis.",
+    "styles": {
+      "postcard": {
+        "name": "Postal",
+        "description": "Tu foto en una postal, con una estampilla y un matasellos que muestra cuándo se tomó."
+      },
+      "instantPrint": {
+        "name": "Foto instantánea",
+        "description": "Una foto cuadrada en una tarjeta blanca inclinada, con la fecha escrita abajo."
+      },
+      "film": {
+        "name": "Película",
+        "description": "Una foto impresa de las de antes, con grano, una fuga de luz y la fecha en naranja."
+      },
+      "mosaicWall": {
+        "name": "Muro de mosaico",
+        "description": "Cuatro fotos a la vez, que cambian de una en una."
+      },
+      "galleryMat": {
+        "name": "Paspartú",
+        "description": "La foto completa, enmarcada en la pared de una galería."
+      },
+      "smartPair": {
+        "name": "Par inteligente",
+        "description": "Dos fotos verticales lado a lado, para llenar la pantalla."
+      },
+      "instantPrintPile": {
+        "name": "Pila de fotos instantáneas",
+        "description": "Las fotos caen sobre un escritorio, una tras otra."
+      },
+      "colorGlow": {
+        "name": "Brillo de color",
+        "description": "La foto completa, sobre un fondo iluminado con sus propios colores."
+      }
+    }
+  },
   "featuresGrid": {
     "heading": "Todo lo que necesitas para una visualización perfecta",
     "kenBurns": {
       "label": "Cinematográfico",
       "title": "Efecto Ken Burns",
-      "description": "Un sutil balanceo y zoom da vida a tus fotos con un elegante movimiento estilo documental que cautiva sin distraer."
+      "description": "Un sutil balanceo y zoom da vida a tus fotos con un elegante movimiento estilo documental que cautiva sin distraer.",
+      "demoLabel": "iPad con fotos que se mueven y se acercan lentamente"
     },
     "faceDetection": {
       "label": "Inteligente",
@@ -70,7 +112,7 @@
     "nightMode": {
       "label": "Considerado",
       "title": "Modo Nocturno",
-      "description": "Atenúa y da tinte automáticamente la pantalla por la noche, protegiendo tu sueño mientras mantiene los recuerdos visibles.",
+      "description": "En tu iPad o iPhone, una pantalla tenue y cálida protege tu sueño y mantiene visibles tus recuerdos.",
       "sliderBefore": "Normal",
       "sliderAfter": "Nocturno"
     },
@@ -90,6 +132,28 @@
       }
     }
   },
+  "tvShowcase": {
+    "label": "Apple TV",
+    "heading": "Tus fotos en la <em>pantalla grande</em>",
+    "subtitle": "PicBox también está en Apple TV. Elige un álbum y la pantalla más grande de tu casa se convierte en un marco de fotos.",
+    "tvLabel": "PicBox en Apple TV, con Muro de mosaico, Película y fotos a pantalla completa",
+    "ipadLabel": "PicBox en iPad, con una postal",
+    "points": {
+      "styles": {
+        "title": "Todo lo que te gusta",
+        "description": "Los mismos ocho estilos de foto, el efecto Ken Burns, el reloj y el clima."
+      },
+      "library": {
+        "title": "Tus propios álbumes",
+        "description": "Reproduce cualquier álbum de tu fototeca de iCloud."
+      },
+      "purchase": {
+        "title": "Una sola compra",
+        "description": "Compra Premium una vez y úsalo en tu iPad, iPhone y Apple TV."
+      }
+    },
+    "requirement": "Requiere tvOS 17.6 o posterior."
+  },
   "lifestylePreview": {
     "waitlist": {
       "heading": "Imagínalo en <your>tu</your> hogar",
@@ -108,10 +172,6 @@
         "title": "Compañero de oficina en casa",
         "description": "Mantén los recuerdos familiares cerca mientras trabajas desde casa."
       },
-      "kitchen": {
-        "title": "Pantalla para el mostrador de cocina",
-        "description": "Ilumina tu cocina con fotos familiares rotativas."
-      },
       "family": {
         "title": "Exhibición de fotos familiares",
         "description": "Convierte cualquier habitación en una galería de tus mejores momentos."
@@ -119,6 +179,10 @@
       "nightstand": {
         "title": "Compañero de mesa de noche",
         "description": "Despierta con tus recuerdos favoritos gracias al Modo Nocturno."
+      },
+      "entryway": {
+        "title": "Bienvenida en la entrada",
+        "description": "Recibe a todos los que llegan con una foto favorita."
       }
     }
   },
@@ -128,7 +192,7 @@
     "role": "Usuario Beta"
   },
   "finalCta": {
-    "heading": "¿Listo para transformar tu iPad?",
+    "heading": "¿Listo para transformar tu iPad o tu TV?",
     "features": {
       "noSubscription": "Sin suscripción requerida",
       "worksOffline": "Funciona sin conexión",
